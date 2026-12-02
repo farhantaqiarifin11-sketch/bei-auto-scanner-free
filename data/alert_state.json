@@ -138,17 +138,23 @@
     "WIIM"
   ],
   "2026-12-02_ROUTINE": [
+    "ADMR",
     "AIMS",
     "BBCA",
     "BBNI",
     "BDMN",
     "CENT",
     "CYBR",
+    "DPUM",
     "ICBP",
+    "INDY",
     "INKP",
+    "JATI",
     "KKGI",
     "MARK",
+    "MDKA",
     "MGLV",
+    "MSJA",
     "NEST",
     "NISP",
     "PPRI",
@@ -157,7 +163,11 @@
     "SIDO",
     "SILO",
     "SMRA",
+    "SRSN",
     "TKIM",
-    "TSPC"
+    "TRIN",
+    "TSPC",
+    "ULTJ",
+    "WIIM"
   ]
 }
