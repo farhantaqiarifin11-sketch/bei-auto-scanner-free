@@ -208,15 +208,24 @@
     "VOKS"
   ],
   "2026-12-04_ROUTINE": [
+    "ACES",
     "ASII",
+    "ASPR",
+    "AYAM",
     "BDKR",
     "BSML",
+    "BUKA",
     "COCO",
     "FUJI",
+    "GDST",
     "KOCI",
+    "MANG",
+    "MSTI",
     "PART",
     "PCAR",
     "PPRI",
-    "RATU"
+    "RATU",
+    "RSCH",
+    "SMSM"
   ]
 }
