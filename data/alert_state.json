@@ -256,6 +256,9 @@
     "UNTR"
   ],
   "2026-12-07_ROUTINE": [
+    "AMMN",
+    "ANTM",
+    "ARCI",
     "AVIA",
     "BLES",
     "CMRY",
@@ -271,7 +274,9 @@
     "ICBP",
     "INKP",
     "INTP",
+    "KDTN",
     "KLBF",
+    "MDKA",
     "PART",
     "POLA",
     "POWR",
@@ -285,7 +290,8 @@
     "TRON",
     "TUGU",
     "ULTJ",
-    "UNVR"
+    "UNVR",
+    "VICI"
   ],
   "2026-12-07_TOP10": [
     "BBRI",
