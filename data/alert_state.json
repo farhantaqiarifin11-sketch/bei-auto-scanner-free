@@ -396,17 +396,20 @@
     "SILO"
   ],
   "2026-12-09_ROUTINE": [
+    "ADMF",
     "ASGR",
     "BFIN",
     "BMRI",
     "BSDE",
     "CFIN",
     "CMNT",
+    "DKHH",
     "EXCL",
     "HBAT",
     "HEAL",
     "HRME",
     "JARR",
+    "KJEN",
     "LPPF",
     "LSIP",
     "MIDI",
@@ -417,6 +420,7 @@
     "SHID",
     "SMGR",
     "STRK",
+    "TOSK",
     "TUGU"
   ],
   "2026-12-09_TOP10": [
