@@ -521,6 +521,7 @@
     "SOCI"
   ],
   "2026-12-11_ROUTINE": [
+    "ASPR",
     "AUTO",
     "BJBR",
     "BOBA",
@@ -535,11 +536,17 @@
     "HRME",
     "INDO",
     "JARR",
+    "JSMR",
+    "KLBF",
     "NICL",
+    "OKAS",
+    "PGEO",
     "PKPK",
     "RMKO",
     "SIMP",
     "SMIL",
-    "TEBE"
+    "TEBE",
+    "TOTL",
+    "UNTR"
   ]
 }
