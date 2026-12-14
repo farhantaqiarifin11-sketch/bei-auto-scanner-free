@@ -551,6 +551,7 @@
   ],
   "2026-12-14_ROUTINE": [
     "ACES",
+    "AMMN",
     "ASGR",
     "ASII",
     "BBHI",
@@ -559,9 +560,11 @@
     "BSSR",
     "CFIN",
     "GEMS",
+    "HMSP",
     "HRME",
     "ICBP",
     "INTP",
+    "JPFA",
     "JSMR",
     "KDTN",
     "KLBF",
@@ -571,9 +574,13 @@
     "MPMX",
     "MYOR",
     "NASI",
+    "OPMS",
     "POLA",
     "SIDO",
-    "UNIQ"
+    "TCPI",
+    "TLKM",
+    "UNIQ",
+    "UNVR"
   ],
   "2026-12-14_TOP10": [
     "ACES",
