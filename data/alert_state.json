@@ -557,8 +557,14 @@
     "BBHI",
     "BDMN",
     "BFIN",
+    "BREN",
+    "BRMS",
+    "BSDE",
     "BSSR",
     "CFIN",
+    "DOID",
+    "FOLK",
+    "FUJI",
     "GEMS",
     "HMSP",
     "HRME",
@@ -580,7 +586,8 @@
     "TCPI",
     "TLKM",
     "UNIQ",
-    "UNVR"
+    "UNVR",
+    "WIFI"
   ],
   "2026-12-14_TOP10": [
     "ACES",
