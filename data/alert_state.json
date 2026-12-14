@@ -550,12 +550,19 @@
     "UNTR"
   ],
   "2026-12-14_ROUTINE": [
+    "ACES",
     "ASGR",
     "ASII",
+    "BBHI",
+    "BDMN",
+    "BFIN",
+    "BSSR",
     "CFIN",
+    "GEMS",
     "HRME",
     "ICBP",
     "INTP",
+    "JSMR",
     "KDTN",
     "KLBF",
     "MGLV",
@@ -564,6 +571,7 @@
     "MPMX",
     "MYOR",
     "NASI",
+    "POLA",
     "SIDO",
     "UNIQ"
   ],
