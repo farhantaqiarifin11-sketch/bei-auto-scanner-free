@@ -671,6 +671,9 @@
     "DOID",
     "EMTK",
     "FILM",
+    "FUJI",
+    "GEMS",
+    "HMSP",
     "HRUM",
     "IATA",
     "IMPC",
@@ -685,6 +688,8 @@
     "MKAP",
     "MMIX",
     "MNCN",
+    "MSJA",
+    "MSTI",
     "OASA",
     "PART",
     "PCAR",
@@ -697,12 +702,14 @@
     "RATU",
     "RMKO",
     "SMAR",
+    "SMRA",
     "SSMS",
     "TEBE",
     "TINS",
     "TKIM",
     "TLKM",
     "TPIA",
+    "UNSP",
     "UNVR"
   ]
 }
