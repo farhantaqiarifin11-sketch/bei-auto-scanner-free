@@ -655,6 +655,7 @@
     "AYAM",
     "BBNI",
     "BIKE",
+    "BIPI",
     "BJBR",
     "BJTM",
     "BSML",
@@ -667,6 +668,7 @@
     "CYBR",
     "DEWI",
     "FILM",
+    "HRUM",
     "IATA",
     "IMPC",
     "INDO",
@@ -683,6 +685,7 @@
     "PART",
     "PCAR",
     "PGEO",
+    "PGUN",
     "PLAN",
     "PPGL",
     "PPRI",
@@ -692,6 +695,9 @@
     "SSMS",
     "TEBE",
     "TINS",
-    "TPIA"
+    "TKIM",
+    "TLKM",
+    "TPIA",
+    "UNVR"
   ]
 }
