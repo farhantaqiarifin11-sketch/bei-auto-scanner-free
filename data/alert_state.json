@@ -712,18 +712,6 @@
     "UNSP",
     "UNVR"
   ],
-  "2026-12-17_TOP10": [
-    "BBRI",
-    "BUVA",
-    "BWPT",
-    "CMRY",
-    "FAST",
-    "GEMS",
-    "JRPT",
-    "KDTN",
-    "MNCN",
-    "SMGR"
-  ],
   "2026-12-17_MOMENTUM": [
     "AVIA",
     "BAJA",
@@ -735,5 +723,29 @@
     "FAST",
     "FILM",
     "JARR"
+  ],
+  "2026-12-17_ROUTINE": [
+    "CYBR",
+    "EMAS",
+    "FILM",
+    "FUJI",
+    "GEMS",
+    "IATA",
+    "KETR",
+    "MINA",
+    "RAJA",
+    "TPIA"
+  ],
+  "2026-12-17_TOP10": [
+    "BBRI",
+    "BUVA",
+    "BWPT",
+    "CMRY",
+    "FAST",
+    "GEMS",
+    "JRPT",
+    "KDTN",
+    "MNCN",
+    "SMGR"
   ]
 }
