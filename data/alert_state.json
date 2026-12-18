@@ -811,18 +811,6 @@
     "MNCN",
     "SMGR"
   ],
-  "2026-12-18_TOP10": [
-    "ACES",
-    "AMRT",
-    "BINA",
-    "CBDK",
-    "CLEO",
-    "CSMI",
-    "DEWI",
-    "MBMA",
-    "PLAN",
-    "STRK"
-  ],
   "2026-12-18_MOMENTUM": [
     "BIPI",
     "COIN",
@@ -834,5 +822,29 @@
     "TOBA",
     "TRIN",
     "VKTR"
+  ],
+  "2026-12-18_ROUTINE": [
+    "ADRO",
+    "BYAN",
+    "MBMA",
+    "MPMX",
+    "NASI",
+    "NICL",
+    "SRSN",
+    "TRIN",
+    "UNSP",
+    "VKTR"
+  ],
+  "2026-12-18_TOP10": [
+    "ACES",
+    "AMRT",
+    "BINA",
+    "CBDK",
+    "CLEO",
+    "CSMI",
+    "DEWI",
+    "MBMA",
+    "PLAN",
+    "STRK"
   ]
 }
