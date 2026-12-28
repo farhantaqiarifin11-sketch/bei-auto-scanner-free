@@ -987,5 +987,17 @@
     "SSMS"
   ],
   "2026-12-25_MOMENTUM": [],
-  "2026-12-28_TOP10": []
+  "2026-12-28_TOP10": [],
+  "2026-12-28_MOMENTUM": [
+    "BSML",
+    "DOID",
+    "KOKA",
+    "OASA",
+    "PICO",
+    "SMSM",
+    "STRK",
+    "TKIM",
+    "TOBA",
+    "TRUK"
+  ]
 }
