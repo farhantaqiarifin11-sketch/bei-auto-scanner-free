@@ -1,16 +1,4 @@
 {
-  "2026-12-09_TOP10": [
-    "ADMF",
-    "AVIA",
-    "CBDK",
-    "DSNG",
-    "INDF",
-    "MSJA",
-    "PNBN",
-    "SMGR",
-    "TBIG",
-    "UNTR"
-  ],
   "2026-12-10_ROUTINE": [
     "AADI",
     "AMRT",
@@ -750,5 +738,17 @@
     "TAPG",
     "TOWR"
   ],
-  "2026-12-28_TOP10": []
+  "2026-12-28_TOP10": [],
+  "2026-12-29_ROUTINE": [
+    "AKRA",
+    "AREA",
+    "BDMN",
+    "BWPT",
+    "CMRY",
+    "MGLV",
+    "MYOR",
+    "ULTJ",
+    "UNVR",
+    "WIIM"
+  ]
 }
