@@ -723,12 +723,22 @@
     "ADMF",
     "BRPT",
     "BSML",
+    "CMNP",
     "CYBR",
     "DOOH",
     "EXCL",
+    "INCO",
+    "INDF",
     "INET",
     "IRSX",
+    "MBMA",
+    "MSTI",
+    "POLA",
+    "RATU",
     "SCMA",
+    "TAPG",
+    "TINS",
+    "TPIA",
     "TRUK"
   ]
 }
